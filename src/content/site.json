@@ -19,7 +19,7 @@
   },
   "bakery": {
     "eyebrow": "Bakery + cakes",
-    "heading": "Cakes for all occasions.",
+    "heading": "Cakes for all occasions",
     "description": "The pastry counter brings together medialunas, pain au chocolat, alfajores, conchas, cookies, and small-batch seasonal bakes. Custom cakes and dessert tables are designed for weddings, birthdays, showers, and everything worth gathering for.",
     "image": "/images/custom-cake.jpg",
     "imageAlt": "A two-tier floral custom cake by pastry chef Veruska Samanez",
@@ -30,7 +30,7 @@
   },
   "story": {
     "eyebrow": "Meet the chefs + owners",
-    "heading": "Built from two culinary careers and one shared kitchen.",
+    "heading": "Built from two culinary careers and one shared kitchen",
     "description": "Brian and Veruska met at the Culinary Institute of America. After years in restaurants and small businesses across New York and New Jersey, they opened Libélula in the Montclair community where they are raising their family.",
     "image": "/images/chefs.webp",
     "imageAlt": "Chefs and owners Veruska Samanez and Brian Martinez inside Libélula",
@@ -73,7 +73,7 @@
   },
   "social": {
     "eyebrow": "From the kitchen",
-    "heading": "Plates, pastries, and the dining room.",
+    "heading": "Plates, pastries, and the dining room",
     "buttonText": "@libelulamontclair",
     "images": [
       {
@@ -95,7 +95,7 @@
   },
   "reservation": {
     "eyebrow": "Reservations",
-    "heading": "Reserve at Libélula.",
+    "heading": "Reserve at Libélula",
     "description": "Choose a date and we’ll show only times that fit that day’s hours. Confirm your party size, date, and time on Google’s reservation page.",
     "liveLinkText": "Reserve with Google"
   },
@@ -128,7 +128,7 @@
   },
   "contact": {
     "eyebrow": "Plan something delicious",
-    "heading": "Custom cakes, catering, private events, and questions.",
+    "heading": "Custom cakes, catering, private events, and questions",
     "description": "Tell us what you’re planning.",
     "email": "info@libelulamontclair.com"
   },

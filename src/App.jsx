@@ -538,7 +538,7 @@ function MenuPage() {
       </section>
 
       <section className="menu-page-actions">
-        <div><p className="eyebrow">Ready to visit?</p><h2>Come by for the bakery, breakfast, lunch, or weekend dinner.</h2></div>
+        <div><p className="eyebrow">Ready to visit?</p><h2>Come by for the bakery, breakfast, lunch, or weekend dinner</h2></div>
         <div>
           <a className="button button-coral" href={site.links.reservations} {...external}>Reserve a table <span aria-hidden="true">↗</span></a>
           <a className="text-link light-link" href="/#contact">Custom cake or catering <span aria-hidden="true">→</span></a>
